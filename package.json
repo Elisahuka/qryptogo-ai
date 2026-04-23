@@ -1,0 +1,25 @@
+{
+  "name": "qryptogo-ai-assistant",
+  "version": "1.0.0",
+  "description": "Daily crypto, fintech, and regulatory intelligence assistant for QryptoGo",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "daily:update": "node src/index.js",
+    "start": "node src/index.js"
+  },
+  "keywords": [
+    "crypto",
+    "fintech",
+    "regulation",
+    "indonesia",
+    "ai",
+    "cli"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "@google/generative-ai": "^0.21.0"
+  }
+}
